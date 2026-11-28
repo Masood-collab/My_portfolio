@@ -1,78 +1,746 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Masood Ul Hassan — Computer Science student and aspiring developer.">
-<meta name="theme-color" content="#070713"><title>Masood Ul Hassan | Developer Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="scroll-progress" id="scrollProgress"></div>
-<header class="site-header">
-<a class="brand" href="#home"><span class="brand-mark">MH</span><span>Masood <b>Ul Hassan</b></span></a>
-<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
-<nav id="mainNav"><a class="active" href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
-<a class="nav-cta" href="assets/masood-ul-hassan-cv.pdf" download>Download CV ↓</a>
-</header>
-<main>
-<section class="hero section" id="home">
-<div class="hero-grid"></div>
-<div class="hero-copy reveal">
-<div class="eyebrow"><i></i> HELLO, I'M MASOOD</div>
-<h1>Masood <span>Ul Hassan</span></h1>
-<h2>Computer Science Student <em>|</em> <strong class="typing-role" id="typingRole">Cybersecurity Learner</strong><span class="typing-cursor">|</span></h2>
-<p class="hero-lead">Building digital experiences through code, creativity, and technology.</p>
-<p class="hero-desc">A Computer Science undergraduate exploring web development, Python programming, data analysis, and cybersecurity fundamentals.</p>
-<div class="hero-actions"><a class="btn primary" href="#projects">Explore My Projects ↗</a><a class="btn secondary" href="assets/masood-ul-hassan-cv.pdf" download>Download CV ↓</a><a class="btn outline" href="#contact">Contact Me</a></div>
-<div class="socials"><a aria-label="GitHub" href="https://github.com/masoodulhassan" target="_blank" rel="noreferrer">GH</a><a aria-label="LinkedIn" href="https://www.linkedin.com/in/masoodulhassan" target="_blank" rel="noreferrer">in</a><a aria-label="WhatsApp" href="https://wa.me/923120766273" target="_blank" rel="noreferrer">WA</a><a aria-label="Email" href="mailto:hassanmasood4460@gmail.com">@</a></div>
-</div>
-<div class="hero-visual reveal">
-<div class="portrait-ring"></div><img class="portrait" src="assets/masood-illustrated-avatar.jpg" alt="Masood Ul Hassan">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Masood Ul Hassan — Computer Science student and aspiring developer.">
+    <meta name="theme-color" content="#070713">
 
-</div>
-</section>
-<section class="content-section section" id="about">
-<div class="section-heading"><span class="section-kicker">01 / ABOUT ME</span><h2>The Person Behind <span class="gradient">the Code</span></h2><p>Learning today. Building tomorrow.</p></div>
-<div class="about-grid reveal"><div class="about-copy"><h3>About <span class="gradient">Me</span></h3><p>I am pursuing a Bachelor of Science in Computer Science at the University of Sargodha, Pakistan. I am interested in building practical software solutions, developing web applications, working with Python, and exploring data analysis and cybersecurity.</p><p class="tagline">Learning Today. Building Tomorrow.</p>
-<div class="mini-cards"><div class="mini-card"><b>⌘</b>Web Development<br>& Programming</div><div class="mini-card"><b>▥</b>Data Analysis<br>& AI</div><div class="mini-card"><b>⬡</b>Cybersecurity<br>Fundamentals</div></div></div></div>
-</section>
-<section class="content-section section" id="skills">
-<div class="section-heading"><span class="section-kicker">02 / WHAT I WORK WITH</span><h2>Technical <span class="gradient">Skills</span></h2><p>Tools and technologies I am learning and using in projects.</p></div>
-<div class="skills-grid reveal">
-<article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><p>Writing beginner-to-intermediate programs and problem-solving logic.</p><div class="skill-tags"><span>Python</span><span>OOP</span><span>Problem Solving</span></div></article>
-<article class="skill-card"><div class="skill-icon">◈</div><h3>Web Development</h3><p>Building structured web pages and database-connected applications.</p><div class="skill-tags"><span>HTML</span><span>CSS</span><span>PHP</span><span>MySQL</span></div></article>
-<article class="skill-card"><div class="skill-icon">▥</div><h3>Data Analysis</h3><p>Working with datasets, cleaning records, and preparing summaries.</p><div class="skill-tags"><span>Pandas</span><span>NumPy</span><span>Excel</span></div></article>
-<article class="skill-card"><div class="skill-icon">⬡</div><h3>Cybersecurity</h3><p>Learning core concepts of data protection and safer digital practices.</p><div class="skill-tags"><span>Security Basics</span><span>Data Protection</span></div></article>
-</div></section>
-<section class="content-section section" id="projects">
-<div class="section-heading"><span class="section-kicker">03 / SELECTED WORK</span><h2>Academic <span class="gradient">Projects</span></h2><p>Practice projects and learning work focused on practical problem-solving.</p></div>
-<div class="filter-row"><button class="filter-btn active" data-filter="all">All Projects</button><button class="filter-btn" data-filter="web">Web</button><button class="filter-btn" data-filter="python">Python</button><button class="filter-btn" data-filter="data">Data</button><button class="filter-btn" data-filter="security">Cybersecurity</button></div>
-<div class="projects-grid reveal">
-<article class="project-card" data-category="web"><img src="assets/projects/travel-crm.svg" alt="Travel CRM dashboard concept"><div class="project-info"><h3>Travel & Tourism Agency CRM</h3><p>An academic web application concept for managing tour packages, customer inquiries, bookings, and client records through an admin interface.</p><div class="project-logos"><span class="tech-logo php-logo">php</span><span class="tech-logo mysql-logo">MySQL</span><span class="tech-logo bootstrap-logo">B</span></div><div class="project-meta"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div><p class="project-note">Academic project concept • Preview illustration</p></div></article>
-<article class="project-card" data-category="python"><img src="assets/projects/expert-system.svg" alt="Pakistan smart travel expert system diagram"><div class="project-info"><h3>Pakistan Smart Travel & Transport Expert System</h3><p>A Python rule-based expert system concept that recommends intercity routes and transport options using budget, distance, and preferences.</p><div class="project-logos"><span class="tech-logo python-logo">Py</span><span class="tech-logo route-logo">↗</span><span class="tech-logo logic-logo">AI</span></div><div class="project-meta"><span>Python</span><span>Rule Logic</span><span>Expert System</span></div><p class="project-note">Academic project • Preview illustration</p></div></article>
-<article class="project-card" data-category="data"><img src="assets/projects/data-pipeline.svg" alt="Python data analysis pipeline illustration"><div class="project-info"><h3>Python Data Analysis Pipeline</h3><p>A learning project using Pandas and NumPy to clean records, combine datasets, calculate summaries, and export reports to Excel or CSV.</p><div class="project-logos"><span class="tech-logo python-logo">Py</span><span class="tech-logo pandas-logo">Pd</span><span class="tech-logo excel-logo">X</span></div><div class="project-meta"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Excel</span></div><p class="project-note">Learning project • Preview illustration</p></div></article>
-<article class="project-card" data-category="security"><img src="assets/projects/cyber-awareness.svg" alt="Cybersecurity awareness illustration"><div class="project-info"><h3>Cybersecurity Awareness & Data Protection</h3><p>An educational project covering phishing awareness, password hygiene, and practical guidance for protecting personal information.</p><div class="project-logos"><span class="tech-logo shield-logo">⌑</span><span class="tech-logo lock-logo">▣</span><span class="tech-logo cyber-logo">SEC</span></div><div class="project-meta"><span>Cybersecurity</span><span>Awareness</span><span>Data Protection</span></div><p class="project-note">Learning project • Preview illustration</p></div></article>
-</div></section>
-<section class="content-section section" id="experience">
-<div class="section-heading"><span class="section-kicker">04 / EXPERIENCE</span><h2>Volunteering & <span class="gradient">Experience</span></h2></div>
-<div class="timeline reveal">
-<article class="timeline-card"><div class="timeline-icon">✚</div><div><h3>Polio Eradication Volunteer</h3><p>Participated in a polio vaccination campaign, supporting community awareness and field activities.</p></div><small>Volunteering</small></article>
-<article class="timeline-card"><div class="timeline-icon">▦</div><div><h3>Hospital Data Management Assistance</h3><p>Assisted health workers with data entry, digital record management, and organizing information using Microsoft Excel.</p></div><small>Experience</small></article>
-</div></section>
-<section class="content-section section" id="education">
-<div class="section-heading"><span class="section-kicker">05 / EDUCATION & LEARNING</span><h2>Education & <span class="gradient">Courses</span></h2></div>
-<div class="education-box reveal"><div class="education-icon">🎓</div><div><h3>BS Computer Science</h3><p>University of Sargodha, Pakistan</p><p>2025 — Present</p></div></div>
-<div class="skills-grid reveal" style="margin-top:22px">
-<article class="skill-card"><h3>Python Fundamentals</h3><p>Cisco — Learning</p></article><article class="skill-card"><h3>Cybersecurity</h3><p>Coursera — Learning</p></article><article class="skill-card"><h3>Digital Marketing</h3><p>Coursera — Learning</p></article><article class="skill-card"><h3>Video Editing</h3><p>Digital Skills Training — Learning</p></article>
-</div></section>
-<section class="content-section section" id="contact">
-<div class="section-heading"><span class="section-kicker">06 / GET IN TOUCH</span><h2>Let's <span class="gradient">Connect</span></h2><p>For collaboration, academic projects, or professional opportunities.</p></div>
-<div class="contact-grid reveal"><div class="contact-card"><h3>Contact Details</h3><p>You can reach me through email, WhatsApp, GitHub, or LinkedIn.</p><div class="contact-links"><a href="mailto:hassanmasood4460@gmail.com">✉ hassanmasood4460@gmail.com</a><a href="https://wa.me/923120766273" target="_blank" rel="noreferrer">◉ WhatsApp: +92 312 0766273</a><a href="https://github.com/masoodulhassan" target="_blank" rel="noreferrer">⌘ github.com/masoodulhassan</a><a href="https://www.linkedin.com/in/masoodulhassan" target="_blank" rel="noreferrer">in linkedin.com/in/masoodulhassan</a></div></div>
-<div class="contact-card"><h3>Send a Message</h3><p>This form opens your email application with the message filled in.</p><form class="contact-form" id="contactForm"><input id="senderName" type="text" placeholder="Your name" required><input id="senderEmail" type="email" placeholder="Your email" required><textarea id="senderMessage" placeholder="Your message" required></textarea><button class="btn primary" type="submit">Prepare Email ↗</button></form></div></div>
-</section>
+    <title>Masood Ul Hassan | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="site-header">
+
+    <a class="brand" href="#home">
+        <span class="brand-mark">MH</span>
+        <span>Masood <b>Ul Hassan</b></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+    </button>
+
+    <nav id="mainNav">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="nav-cta" href="masood-ul-hassan-cv.pdf" download>
+        Download CV ↓
+    </a>
+
+</header>
+
+<main>
+
+    <!-- HOME SECTION -->
+
+    <section class="hero section" id="home">
+
+        <div class="hero-grid"></div>
+
+        <div class="hero-copy reveal">
+
+            <div class="eyebrow">
+                <i></i> HELLO, I'M MASOOD
+            </div>
+
+            <h1>
+                Masood <span>Ul Hassan</span>
+            </h1>
+
+            <h2>
+                Computer Science Student
+                <em>|</em>
+                <strong class="typing-role" id="typingRole">
+                    Cybersecurity Learner
+                </strong>
+                <span class="typing-cursor">|</span>
+            </h2>
+
+            <p class="hero-lead">
+                Building digital experiences through code, creativity, and technology.
+            </p>
+
+            <p class="hero-desc">
+                A Computer Science undergraduate exploring web development,
+                Python programming, data analysis, and cybersecurity fundamentals.
+            </p>
+
+            <div class="hero-actions">
+
+                <a class="btn primary" href="#projects">
+                    Explore My Projects ↗
+                </a>
+
+                <a class="btn secondary" href="masood-ul-hassan-cv.pdf" download>
+                    Download CV ↓
+                </a>
+
+                <a class="btn outline" href="#contact">
+                    Contact Me
+                </a>
+
+            </div>
+
+            <div class="socials">
+
+                <a aria-label="GitHub"
+                   href="https://github.com/masoodulhassan"
+                   target="_blank" rel="noreferrer">GH</a>
+
+                <a aria-label="LinkedIn"
+                   href="https://www.linkedin.com/in/masoodulhassan"
+                   target="_blank" rel="noreferrer">in</a>
+
+                <a aria-label="WhatsApp"
+                   href="https://wa.me/923120766273"
+                   target="_blank" rel="noreferrer">WA</a>
+
+                <a aria-label="Email"
+                   href="mailto:hassanmasood4460@gmail.com">@</a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-visual reveal">
+
+            <div class="portrait-ring"></div>
+
+            <!-- PROFILE PICTURE -->
+            <img
+                class="portrait"
+                src="masood-illustrated-avatar.jpg"
+                alt="Masood Ul Hassan"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="content-section section" id="about">
+
+        <div class="section-heading">
+
+            <span class="section-kicker">01 / ABOUT ME</span>
+
+            <h2>
+                The Person Behind
+                <span class="gradient">the Code</span>
+            </h2>
+
+            <p>Learning today. Building tomorrow.</p>
+
+        </div>
+
+        <div class="about-grid reveal">
+
+            <div class="about-copy">
+
+                <h3>
+                    About <span class="gradient">Me</span>
+                </h3>
+
+                <p>
+                    I am pursuing a Bachelor of Science in Computer Science
+                    at the University of Sargodha, Pakistan. I am interested
+                    in building practical software solutions, developing web
+                    applications, working with Python, and exploring data
+                    analysis and cybersecurity.
+                </p>
+
+                <p class="tagline">
+                    Learning Today. Building Tomorrow.
+                </p>
+
+                <div class="mini-cards">
+
+                    <div class="mini-card">
+                        <b>⌘</b>
+                        Web Development<br>& Programming
+                    </div>
+
+                    <div class="mini-card">
+                        <b>▥</b>
+                        Data Analysis<br>& AI
+                    </div>
+
+                    <div class="mini-card">
+                        <b>⬡</b>
+                        Cybersecurity<br>Fundamentals
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+
+    <section class="content-section section" id="skills">
+
+        <div class="section-heading">
+
+            <span class="section-kicker">02 / WHAT I WORK WITH</span>
+
+            <h2>
+                Technical <span class="gradient">Skills</span>
+            </h2>
+
+            <p>
+                Tools and technologies I am learning and using in projects.
+            </p>
+
+        </div>
+
+        <div class="skills-grid reveal">
+
+            <article class="skill-card">
+
+                <div class="skill-icon">⌘</div>
+
+                <h3>Programming</h3>
+
+                <p>
+                    Writing beginner-to-intermediate programs
+                    and problem-solving logic.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>OOP</span>
+                    <span>Problem Solving</span>
+                </div>
+
+            </article>
+
+
+            <article class="skill-card">
+
+                <div class="skill-icon">◈</div>
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Building structured web pages and
+                    database-connected applications.
+                </p>
+
+                <div class="skill-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>PHP</span>
+                    <span>MySQL</span>
+                </div>
+
+            </article>
+
+
+            <article class="skill-card">
+
+                <div class="skill-icon">▥</div>
+
+                <h3>Data Analysis</h3>
+
+                <p>
+                    Working with datasets, cleaning records,
+                    and preparing summaries.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Pandas</span>
+                    <span>NumPy</span>
+                    <span>Excel</span>
+                </div>
+
+            </article>
+
+
+            <article class="skill-card">
+
+                <div class="skill-icon">⬡</div>
+
+                <h3>Cybersecurity</h3>
+
+                <p>
+                    Learning core concepts of data protection
+                    and safer digital practices.
+                </p>
+
+                <div class="skill-tags">
+                    <span>Security Basics</span>
+                    <span>Data Protection</span>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+
+    <section class="content-section section" id="projects">
+
+        <div class="section-heading">
+
+            <span class="section-kicker">03 / SELECTED WORK</span>
+
+            <h2>
+                Academic <span class="gradient">Projects</span>
+            </h2>
+
+            <p>
+                Practice projects and learning work focused on practical problem-solving.
+            </p>
+
+        </div>
+
+        <div class="filter-row">
+
+            <button class="filter-btn active" data-filter="all">
+                All Projects
+            </button>
+
+            <button class="filter-btn" data-filter="web">
+                Web
+            </button>
+
+            <button class="filter-btn" data-filter="python">
+                Python
+            </button>
+
+            <button class="filter-btn" data-filter="data">
+                Data
+            </button>
+
+            <button class="filter-btn" data-filter="security">
+                Cybersecurity
+            </button>
+
+        </div>
+
+
+        <div class="projects-grid reveal">
+
+            <!-- PROJECT 1 -->
+
+            <article class="project-card" data-category="web">
+
+                <img
+                    src="travel-crm.svg"
+                    alt="Travel CRM dashboard concept"
+                >
+
+                <div class="project-info">
+
+                    <h3>Travel & Tourism Agency CRM</h3>
+
+                    <p>
+                        An academic web application concept for managing
+                        tour packages, customer inquiries, bookings,
+                        and client records through an admin interface.
+                    </p>
+
+                    <div class="project-logos">
+                        <span class="tech-logo php-logo">php</span>
+                        <span class="tech-logo mysql-logo">MySQL</span>
+                        <span class="tech-logo bootstrap-logo">B</span>
+                    </div>
+
+                    <div class="project-meta">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>Bootstrap</span>
+                    </div>
+
+                    <p class="project-note">
+                        Academic project concept • Preview illustration
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 2 -->
+
+            <article class="project-card" data-category="python">
+
+                <img
+                    src="expert-system.svg"
+                    alt="Pakistan smart travel expert system diagram"
+                >
+
+                <div class="project-info">
+
+                    <h3>
+                        Pakistan Smart Travel & Transport Expert System
+                    </h3>
+
+                    <p>
+                        A Python rule-based expert system concept that
+                        recommends intercity routes and transport options
+                        using budget, distance, and preferences.
+                    </p>
+
+                    <div class="project-logos">
+                        <span class="tech-logo python-logo">Py</span>
+                        <span class="tech-logo route-logo">↗</span>
+                        <span class="tech-logo logic-logo">AI</span>
+                    </div>
+
+                    <div class="project-meta">
+                        <span>Python</span>
+                        <span>Rule Logic</span>
+                        <span>Expert System</span>
+                    </div>
+
+                    <p class="project-note">
+                        Academic project • Preview illustration
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 3 -->
+
+            <article class="project-card" data-category="data">
+
+                <img
+                    src="data-pipeline.svg"
+                    alt="Python data analysis pipeline illustration"
+                >
+
+                <div class="project-info">
+
+                    <h3>Python Data Analysis Pipeline</h3>
+
+                    <p>
+                        A learning project using Pandas and NumPy to
+                        clean records, combine datasets, calculate
+                        summaries, and export reports to Excel or CSV.
+                    </p>
+
+                    <div class="project-logos">
+                        <span class="tech-logo python-logo">Py</span>
+                        <span class="tech-logo pandas-logo">Pd</span>
+                        <span class="tech-logo excel-logo">X</span>
+                    </div>
+
+                    <div class="project-meta">
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Excel</span>
+                    </div>
+
+                    <p class="project-note">
+                        Learning project • Preview illustration
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 4 -->
+
+            <article class="project-card" data-category="security">
+
+                <img
+                    src="cyber-awareness.svg"
+                    alt="Cybersecurity awareness illustration"
+                >
+
+                <div class="project-info">
+
+                    <h3>Cybersecurity Awareness & Data Protection</h3>
+
+                    <p>
+                        An educational project covering phishing awareness,
+                        password hygiene, and practical guidance for
+                        protecting personal information.
+                    </p>
+
+                    <div class="project-logos">
+                        <span class="tech-logo shield-logo">⌑</span>
+                        <span class="tech-logo lock-logo">▣</span>
+                        <span class="tech-logo cyber-logo">SEC</span>
+                    </div>
+
+                    <div class="project-meta">
+                        <span>Cybersecurity</span>
+                        <span>Awareness</span>
+                        <span>Data Protection</span>
+                    </div>
+
+                    <p class="project-note">
+                        Learning project • Preview illustration
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXPERIENCE SECTION -->
+
+    <section class="content-section section" id="experience">
+
+        <div class="section-heading">
+
+            <span class="section-kicker">04 / EXPERIENCE</span>
+
+            <h2>
+                Volunteering &
+                <span class="gradient">Experience</span>
+            </h2>
+
+        </div>
+
+        <div class="timeline reveal">
+
+            <article class="timeline-card">
+
+                <div class="timeline-icon">✚</div>
+
+                <div>
+                    <h3>Polio Eradication Volunteer</h3>
+
+                    <p>
+                        Participated in a polio vaccination campaign,
+                        supporting community awareness and field activities.
+                    </p>
+                </div>
+
+                <small>Volunteering</small>
+
+            </article>
+
+
+            <article class="timeline-card">
+
+                <div class="timeline-icon">▦</div>
+
+                <div>
+                    <h3>Hospital Data Management Assistance</h3>
+
+                    <p>
+                        Assisted health workers with data entry,
+                        digital record management, and organizing
+                        information using Microsoft Excel.
+                    </p>
+                </div>
+
+                <small>Experience</small>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+
+    <section class="content-section section" id="education">
+
+        <div class="section-heading">
+
+            <span class="section-kicker">05 / EDUCATION & LEARNING</span>
+
+            <h2>
+                Education & <span class="gradient">Courses</span>
+            </h2>
+
+        </div>
+
+        <div class="education-box reveal">
+
+            <div class="education-icon">🎓</div>
+
+            <div>
+                <h3>BS Computer Science</h3>
+                <p>University of Sargodha, Pakistan</p>
+                <p>2025 — Present</p>
+            </div>
+
+        </div>
+
+        <div class="skills-grid reveal" style="margin-top:22px">
+
+            <article class="skill-card">
+                <h3>Python Fundamentals</h3>
+                <p>Cisco — Learning</p>
+            </article>
+
+            <article class="skill-card">
+                <h3>Cybersecurity</h3>
+                <p>Coursera — Learning</p>
+            </article>
+
+            <article class="skill-card">
+                <h3>Digital Marketing</h3>
+                <p>Coursera — Learning</p>
+            </article>
+
+            <article class="skill-card">
+                <h3>Video Editing</h3>
+                <p>Digital Skills Training — Learning</p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="content-section section" id="contact">
+
+        <div class="section-heading">
+
+            <span class="section-kicker">06 / GET IN TOUCH</span>
+
+            <h2>
+                Let's <span class="gradient">Connect</span>
+            </h2>
+
+            <p>
+                For collaboration, academic projects,
+                or professional opportunities.
+            </p>
+
+        </div>
+
+        <div class="contact-grid reveal">
+
+            <div class="contact-card">
+
+                <h3>Contact Details</h3>
+
+                <p>
+                    You can reach me through email, WhatsApp,
+                    GitHub, or LinkedIn.
+                </p>
+
+                <div class="contact-links">
+
+                    <a href="mailto:hassanmasood4460@gmail.com">
+                        ✉ hassanmasood4460@gmail.com
+                    </a>
+
+                    <a href="https://wa.me/923120766273"
+                       target="_blank" rel="noreferrer">
+                        ◉ WhatsApp: +92 312 0766273
+                    </a>
+
+                    <a href="https://github.com/masoodulhassan"
+                       target="_blank" rel="noreferrer">
+                        ⌘ github.com/masoodulhassan
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/masoodulhassan"
+                       target="_blank" rel="noreferrer">
+                        in linkedin.com/in/masoodulhassan
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <h3>Send a Message</h3>
+
+                <p>
+                    This form opens your email application
+                    with the message filled in.
+                </p>
+
+                <form class="contact-form" id="contactForm">
+
+                    <input
+                        id="senderName"
+                        type="text"
+                        placeholder="Your name"
+                        required
+                    >
+
+                    <input
+                        id="senderEmail"
+                        type="email"
+                        placeholder="Your email"
+                        required
+                    >
+
+                    <textarea
+                        id="senderMessage"
+                        placeholder="Your message"
+                        required
+                    ></textarea>
+
+                    <button class="btn primary" type="submit">
+                        Prepare Email ↗
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
 </main>
-<footer>© <span id="year"></span> Masood Ul Hassan. Built with <span>curiosity & code.</span></footer>
+
+
+<!-- FOOTER -->
+
+<footer>
+    © <span id="year"></span>
+    Masood Ul Hassan. Built with
+    <span>curiosity & code.</span>
+</footer>
+
+
+<!-- JAVASCRIPT FILE -->
 <script src="main.js"></script>
-</body></html>
+
+  </body>
+</html>             
